@@ -1,0 +1,48 @@
+:root{
+  --bg:#f0f2f5;       /* fond gris clair */
+  --text:#111;         /* texte noir foncé */
+  --muted:#666;        /* texte secondaire */
+  --card:#ffffff;      /* fond des cartes */
+  --border:#ddd;       /* bordure claire */
+  --primary:#2d6cdf;   /* bouton principal bleu */
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif;
+}
+
+a{
+  text-decoration:none;
+}
+
+.fade-in{
+  opacity:0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.active{
+  opacity:1;
+  transform: translateY(0);
+}
+
+.card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:14px;
+  color:var(--text);
+}
+
+.btn{
+  border-radius:8px;
+}
+
+.site-footer{
+  border-top:1px solid var(--border);
+  padding:16px 0;
+  color:var(--muted);
+  margin-top:24px;
+}
